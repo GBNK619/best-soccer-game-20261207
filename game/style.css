@@ -1,0 +1,58 @@
+/* style.css: the page around the canvas. Dark green surround, system
+   fonts only, canvas centred and scaled to fit the window. */
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #0a1f12;
+  color: #f2f7f2;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+main {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 16px 12px 24px;
+  text-align: center;
+}
+
+h1 {
+  margin: 4px 0 2px;
+  font-size: 28px;
+  letter-spacing: 0.5px;
+  color: #ffe14d;
+}
+
+.tagline {
+  margin: 0 0 12px;
+  font-size: 15px;
+  color: #c9f7d4;
+}
+
+canvas {
+  display: block;
+  width: min(960px, 100%);
+  height: auto;
+  margin: 0 auto;
+  border: 3px solid #ffe14d;
+  border-radius: 10px;
+  background: #14532a;
+  cursor: crosshair;
+}
+
+canvas:focus-visible {
+  outline: 3px solid #ffffff;
+  outline-offset: 2px;
+}
+
+.controls {
+  margin: 12px 0 0;
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+@media (max-width: 640px) {
+  h1 { font-size: 21px; }
+  .tagline, .controls { font-size: 13px; }
+}
